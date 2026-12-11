@@ -14,9 +14,9 @@
 	},
 	"devDependencies": {
 		"@arethetypeswrong/cli": "0.18.5",
-		"@biomejs/biome": "2.6.9",
+		"@biomejs/biome": "2.6.10",
 		"all-contributors-cli": "7.0.4",
-		"prettier": "3.10.1",
+		"prettier": "3.10.2",
 		"publint": "0.3.25",
 		"typescript": "6.0.3",
 		"zshy": "0.8.1"
