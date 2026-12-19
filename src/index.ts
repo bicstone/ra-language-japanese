@@ -40,7 +40,7 @@ const messages: Required<TranslationMessages> = {
 			move_up: "上へ移動",
 			move_down: "下へ移動",
 			open: "開く",
-			toggle_theme: "ダークモード切替",
+			toggle_theme: "ライト/ダークモード切替",
 			select_columns: "列を編集",
 			update_application: "再読み込み",
 			reset: "元に戻す",
