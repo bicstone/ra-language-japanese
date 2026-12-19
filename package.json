@@ -13,9 +13,9 @@
 		"ra-core": "^5.0.0"
 	},
 	"devDependencies": {
+		"@all-contributors/cli": "7.2.1",
 		"@arethetypeswrong/cli": "0.18.5",
 		"@biomejs/biome": "2.6.10",
-		"all-contributors-cli": "7.0.4",
 		"prettier": "3.10.2",
 		"publint": "0.3.25",
 		"typescript": "6.0.3",
